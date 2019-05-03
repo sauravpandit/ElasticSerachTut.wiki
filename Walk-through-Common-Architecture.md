@@ -1,0 +1,2 @@
+A one common use-case for elastic search will be creating search engine for website. Let us say we have a e-commerce website and we have product search functionality in our application. Traditionally if we use RDBMS we run search query in table columns and then join many query result to provide search operation. The main issue with this solution is it is very slow.
+If we use ELK search it will search faster because of it's text search capability.  
