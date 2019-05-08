@@ -9,5 +9,11 @@ https://www.elastic.co/blog/index-vs-type
 
 **Sharding**: Elastic use distributed architecture which means Indices containing document can be split over node. This process is called Sharding. In Sharding we divide Indices into smaller pieces so that it can operate withing the limit of hardware. We mention shard at Indices creation time the default number is 5. It index already been created we can not change the number of shard. In that we have to create new Indices  and have to move our data into new shards.
 
-Replication : Indices can be replicated over nodes. This ensure high-availability.
-What is a replication group? : A primary shard's replica and primary shard itself
+**Replication** : Indices can be replicated over nodes. This ensure high-availability.
+**What is a replication group?** : A primary shard's replica and primary shard itself
+How Elastic Sync data between primary shard and replica shard : For very CURD operation elastic first update the primary shards and then propagate the changes to replica and it will onle return success if both primary and secondary shards are updated. 
+Elastic search start a query from a Node and the starting Node is call coordinating Node. The responsibility of coordinating node is to propagate the query and merge the result back before sending response.
+
+Distributing data: Distribution of data among nodes happen bu routing. Routing is handled by ELK but if user want they can change it. We can change routing value which will change distribution of the document.
+
+`shard = hash(routing) % total_primary_shards`
