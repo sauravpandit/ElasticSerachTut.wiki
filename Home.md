@@ -9,3 +9,5 @@ Log-stash: Log-stash is data processing pipeline for ELK stack. Initially it was
 
 X-Pac: This is multipurpose plugin for proving various functionality like Authentication and Authorization.
 A monitor for check vitality of ELK stack, like available disk space, cpu usage..
+
+Elastic docker Image : https://github.com/elastic/dockerfiles/tree/7.0
