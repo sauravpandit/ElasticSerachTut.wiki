@@ -17,3 +17,5 @@ Elastic search start a query from a Node and the starting Node is call coordinat
 Distributing data: Distribution of data among nodes happen bu routing. Routing is handled by ELK but if user want they can change it. We can change routing value which will change distribution of the document.
 
 `shard = hash(routing) % total_primary_shards`
+
+Kibana Config : https://www.elastic.co/guide/en/kibana/current/settings.html
