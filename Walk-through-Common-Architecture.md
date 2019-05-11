@@ -32,4 +32,5 @@ Insert data from Kibana dev tool
 
 In Kibana there is a console tool where we can call REST API. Here is the basic format of REST API
 Here is the basic syntax.
-<REST Verb>/<Index>/_doc/<API>
+
+`<REST Verb>/<Index>/_doc/<API>`
