@@ -19,3 +19,17 @@ Distributing data: Distribution of data among nodes happen bu routing. Routing i
 `shard = hash(routing) % total_primary_shards`
 
 Kibana Config : https://www.elastic.co/guide/en/kibana/current/settings.html
+
+Insert data from Kibana dev tool
+
+`POST /product/default/_bulk`
+`{ "index":{ "_id":100 } }`
+`{ "price":100 }`
+`{ "index":{ "_id":101 } }`
+`{ "price":101 }`
+`{ "index":{ "_id":102 } }`
+`{ "price":102 }`
+
+In Kibana there is a console tool where we can call REST API. Here is the basic format of REST API
+Here is the basic syntax.
+<REST Verb>/<Index>/_doc/<API>
