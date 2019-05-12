@@ -34,3 +34,5 @@ In Kibana there is a console tool where we can call REST API. Here is the basic 
 Here is the basic syntax.
 
 `<REST Verb>/<Index>/_doc/<API>`
+
+ You can change the number of shards for an existing index using the _shrink and _split APIs, however this is not a trivial task and pre-planning for the correct number of shards is the optimal approach. **Each Elasticsearch shard is a Lucene index**
